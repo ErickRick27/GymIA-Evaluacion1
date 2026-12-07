@@ -11,12 +11,30 @@
         android:orientation="vertical"
         android:padding="24dp">
 
-        <TextView
-            android:id="@+id/txtTituloIA"
-            style="@style/EstiloTituloPantalla"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/titulo_ia" />
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/txtTituloIA"
+                style="@style/EstiloTituloPantalla"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/titulo_ia" />
+
+            <Button
+                android:id="@+id/btnCerrarIA"
+                style="@style/EstiloBotonSecundario"
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:onClick="volverLista"
+                android:paddingLeft="0dp"
+                android:paddingRight="0dp"
+                android:text="@string/btn_cerrar_ia" />
+        </LinearLayout>
 
         <TextView
             android:id="@+id/txtSubtituloIA"
@@ -46,6 +64,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="22dp"
+            android:onClick="preguntarIA"
             android:text="@string/btn_preguntar_ia" />
 
         <TextView
@@ -71,7 +90,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:lineSpacingExtra="5dp"
-                android:text="@string/ejemplo_respuesta_ia"
+                android:text="@string/placeholder_respuesta_ia"
                 android:textColor="@color/texto_principal"
                 android:textSize="14sp" />
         </LinearLayout>

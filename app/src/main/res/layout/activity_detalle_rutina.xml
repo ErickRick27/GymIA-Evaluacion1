@@ -28,31 +28,32 @@
             android:orientation="vertical">
 
             <TextView
-                android:id="@+id/txtDetalleNombreRutina"
+                android:id="@+id/txtDetalleNombre"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/detalle_nombre_rutina"
+                android:text="@string/detalle_nombre_placeholder"
                 android:textColor="@color/primario"
-                android:textSize="20sp"
+                android:textSize="22sp"
                 android:textStyle="bold" />
 
             <TextView
-                android:id="@+id/txtDetalleFechaNivel"
-                style="@style/EstiloSubtitulo"
+                android:id="@+id/txtDetallePeso"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:layout_marginBottom="14dp"
-                android:text="@string/detalle_fecha_nivel" />
+                android:layout_marginTop="10dp"
+                android:text="@string/detalle_peso_placeholder"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp" />
 
             <TextView
-                android:id="@+id/txtDetalleListaEjercicios"
-                android:layout_width="match_parent"
+                android:id="@+id/txtDetalleSeries"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:lineSpacingExtra="6dp"
-                android:text="@string/detalle_lista_ejercicios"
+                android:layout_marginTop="6dp"
+                android:text="@string/detalle_series_placeholder"
                 android:textColor="@color/texto_principal"
-                android:textSize="15sp" />
+                android:textSize="16sp"
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/txtDetalleObservacion"
@@ -64,28 +65,12 @@
         </LinearLayout>
 
         <Button
-            android:id="@+id/btnMarcarCompletada"
-            style="@style/EstiloBotonPrimario"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="10dp"
-            android:text="@string/btn_marcar_completada" />
-
-        <Button
-            android:id="@+id/btnEditarRutina"
+            android:id="@+id/btnVolverDetalle"
             style="@style/EstiloBotonSecundario"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="10dp"
-            android:text="@string/btn_editar_rutina" />
-
-        <Button
-            android:id="@+id/btnEliminarRutina"
-            style="@style/EstiloBotonSecundario"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/btn_eliminar_rutina"
-            android:textColor="@color/peligro" />
+            android:onClick="volverLista"
+            android:text="@string/btn_volver_detalle" />
 
     </LinearLayout>
 </ScrollView>

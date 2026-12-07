@@ -8,7 +8,7 @@
     <string name="hint_correo">Correo electrónico</string>
     <string name="hint_contrasena">Contraseña</string>
     <string name="btn_ingresar">Ingresar</string>
-    <string name="btn_ir_registro">Crear cuenta nueva</string>
+    <string name="txt_ir_registro">¿No tienes cuenta? Regístrate aquí</string>
 
     <!-- Pantalla 2: Registro -->
     <string name="titulo_registro">Registro de atleta</string>
@@ -21,61 +21,77 @@
     <string name="opcion_resistencia">Resistencia y condición</string>
     <string name="chk_terminos">Acepto los términos de uso y privacidad de GymIA</string>
     <string name="btn_registrar">Registrarme</string>
+    <string name="txt_volver_login">¿Ya tienes cuenta? Inicia sesión</string>
 
-    <!-- Pantalla 3: Lista de rutinas -->
-    <string name="titulo_lista">Mis rutinas</string>
-    <string name="btn_nueva_rutina">+ Nueva</string>
-    <string name="btn_abrir_ia">Rutina IA</string>
-    <string name="subtitulo_historial">Sesiones recientes registradas</string>
+    <!-- Pantalla 3: Lista de ejercicios / rutinas -->
+    <string name="titulo_lista">Mis ejercicios</string>
+    <string name="btn_nueva_rutina">+ Agregar</string>
+    <string name="btn_abrir_ia">IA</string>
+    <string name="btn_cerrar_sesion">X</string>
+    <string name="desc_cerrar_sesion">Cerrar sesión</string>
+    <string name="subtitulo_historial">Toca +1 para sumar una serie o toca la fila para ver el detalle</string>
 
-    <string name="fila1_titulo">Pecho y Tríceps · Lunes</string>
-    <string name="fila1_detalle">4 ejercicios · 45 min · Nivel intermedio</string>
-    <string name="fila1_estado">Completada</string>
+    <!-- Item RecyclerView (item_ejercicio.xml) -->
+    <string name="item_nombre_placeholder">Press de banca plano</string>
+    <string name="item_peso_placeholder">Peso: 60 kg</string>
+    <string name="item_series_placeholder">Series: 4</string>
+    <string name="btn_sumar_serie">+1</string>
 
-    <string name="fila2_titulo">Espalda y Bíceps · Miércoles</string>
-    <string name="fila2_detalle">5 ejercicios · 55 min · Sugerida por IA</string>
-    <string name="fila2_estado">Completada</string>
+    <!-- Pantalla 4: Agregar (Buscar ejercicio con Spinner) -->
+    <string name="titulo_agregar">Buscar ejercicio</string>
+    <string name="subtitulo_agregar">Selecciona el grupo muscular y busca un ejercicio para tu rutina</string>
+    <string name="etiqueta_grupo_spinner">Grupo muscular:</string>
+    <string name="hint_buscar_ejercicio">Nombre del ejercicio (ej. Sentadilla)</string>
+    <string name="btn_buscar_ejercicio">Buscar</string>
+    <string name="btn_volver">Volver</string>
 
-    <string name="fila3_titulo">Pierna Completa · Viernes</string>
-    <string name="fila3_detalle">4 ejercicios · 60 min · Enfoque fuerza</string>
-    <string name="fila3_estado">Pendiente</string>
+    <string-array name="grupos_musculares_array">
+        <item>Pecho</item>
+        <item>Espalda</item>
+        <item>Pierna</item>
+        <item>Hombro</item>
+        <item>Brazos</item>
+        <item>Core</item>
+    </string-array>
 
-    <!-- Pantalla 4: Agregar rutina -->
-    <string name="titulo_agregar">Nueva sesión de entrenamiento</string>
-    <string name="subtitulo_agregar">Registra el grupo muscular y el ejercicio realizado</string>
-    <string name="hint_grupo_muscular">Grupo muscular (ej. Pecho, Pierna)</string>
-    <string name="hint_nombre_ejercicio">Nombre del ejercicio (ej. Press de banca)</string>
-    <string name="hint_series">Series (ej. 4)</string>
-    <string name="hint_repeticiones">Repeticiones (ej. 10)</string>
-    <string name="hint_peso_kg">Peso en kg (ej. 50)</string>
-    <string name="hint_notas_ejercicio">Notas técnicas o descanso (opcional)</string>
-    <string name="btn_guardar_rutina">Guardar sesión</string>
-
-    <!-- Pantalla 5: Detalle de rutina -->
-    <string name="titulo_detalle">Detalle de rutina</string>
-    <string name="detalle_nombre_rutina">Pecho y Tríceps · Fuerza</string>
-    <string name="detalle_fecha_nivel">Fecha: 16/11/2026 · Nivel: Intermedio · Duración: 50 min</string>
-    <string name="detalle_lista_ejercicios">1. Press de banca plano — 4 series × 8 reps (60 kg)
-2. Press inclinado con mancuernas — 3 × 10 reps (20 kg)
-3. Aperturas en polea alta — 3 × 12 reps (15 kg)
-4. Fondos en paralelas — 3 × 10 reps (Peso corporal)</string>
-    <string name="detalle_observacion">Observación: Mantener 90 segundos de descanso entre series pesadas.</string>
-    <string name="btn_marcar_completada">Marcar como completada</string>
-    <string name="btn_editar_rutina">Editar rutina</string>
-    <string name="btn_eliminar_rutina">Eliminar rutina</string>
+    <!-- Pantalla 5: Detalle de ejercicio -->
+    <string name="titulo_detalle">Detalle del ejercicio</string>
+    <string name="detalle_nombre_placeholder">Ejercicio seleccionado</string>
+    <string name="detalle_peso_placeholder">Peso: 0 kg</string>
+    <string name="detalle_series_placeholder">Series realizadas: 0</string>
+    <string name="detalle_observacion">Recomendación: Mantén técnica controlada y descansa 90 segundos entre series.</string>
+    <string name="btn_volver_detalle">Volver a la lista</string>
 
     <!-- Pantalla 6: IA -->
     <string name="titulo_ia">Entrenador GymIA</string>
+    <string name="btn_cerrar_ia">X</string>
     <string name="subtitulo_ia">Describe qué quieres entrenar hoy o cuánto tiempo tienes</string>
-    <string name="hint_prompt_ia">Ej: Tengo 40 minutos y quiero entrenar espalda y hombro en máquina</string>
-    <string name="btn_preguntar_ia">Generar rutina con IA</string>
+    <string name="hint_prompt_ia">Ej: Tengo 40 minutos y quiero entrenar espalda y hombro</string>
+    <string name="btn_preguntar_ia">Preguntar a la IA</string>
     <string name="etiqueta_respuesta_ia">Rutina sugerida por GymIA:</string>
-    <string name="ejemplo_respuesta_ia">Enfoque: Espalda y Hombro (40 min)
+    <string name="placeholder_respuesta_ia">Escribe tu consulta arriba y presiona Preguntar a la IA para recibir una propuesta.</string>
+    <string name="ejemplo_respuesta_ia">Enfoque recomendado (40 min):
 
-• Jalón al pecho en polea: 4 series × 10 reps (Descanso: 60 s)
-• Remo sentado en máquina: 3 series × 12 reps (Descanso: 60 s)
-• Press militar con mancuernas: 3 series × 10 reps (Descanso: 75 s)
-• Elevaciones laterales: 3 series × 15 reps (Descanso: 45 s)
+• Jalón al pecho en polea: 4 series × 10 reps (60 s descanso)
+• Remo sentado en máquina: 3 series × 12 reps (60 s descanso)
+• Press militar con mancuernas: 3 series × 10 reps (75 s descanso)
+• Elevaciones laterales: 3 series × 15 reps (45 s descanso)
 
 Consejo IA: Prioriza el control en la fase excéntrica para evitar fatiga lumbar.</string>
+
+    <!-- Mensajes y validaciones (Kotlin) -->
+    <string name="err_nombre_vacio">Ingresa tu nombre o alias</string>
+    <string name="err_correo_vacio">Ingresa tu correo electrónico</string>
+    <string name="err_correo_invalido">Ingresa un correo con formato válido</string>
+    <string name="err_clave_corta">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="err_claves_distintas">Las contraseñas no coinciden</string>
+    <string name="err_correo_existente">Este correo ya tiene una cuenta registrada</string>
+    <string name="err_campo_vacio">Este campo no puede estar vacío</string>
+    <string name="toast_terminos">Debes aceptar los términos de uso para continuar</string>
+    <string name="toast_registro_ok">Cuenta creada para %1$s (Objetivo: %2$s)</string>
+    <string name="toast_login_error">Correo o contraseña incorrectos</string>
+    <string name="toast_login_ok">¡Bienvenido de vuelta a GymIA!</string>
+    <string name="toast_busqueda">Buscando "%1$s" en %2$s</string>
+    <string name="formato_peso">Peso: %1$s</string>
+    <string name="formato_series">Series: %1$d</string>
 </resources>

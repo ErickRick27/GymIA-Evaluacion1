@@ -27,94 +27,51 @@
             android:layout_marginBottom="20dp"
             android:text="@string/subtitulo_agregar" />
 
-        <EditText
-            android:id="@+id/edtGrupoMuscular"
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/txtEtiquetaSpinner"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            android:hint="@string/hint_grupo_muscular"
-            android:importantForAutofill="no"
-            android:inputType="textCapWords"
-            android:minHeight="48dp"
+            android:layout_marginBottom="6dp"
+            android:text="@string/etiqueta_grupo_spinner"
             android:textColor="@color/texto_principal"
-            android:textColorHint="@color/texto_secundario" />
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spGrupoMuscular"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="16dp"
+            android:entries="@array/grupos_musculares_array" />
 
         <EditText
-            android:id="@+id/edtNombreEjercicio"
+            android:id="@+id/edtBuscarEjercicio"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            android:hint="@string/hint_nombre_ejercicio"
+            android:layout_marginBottom="24dp"
+            android:hint="@string/hint_buscar_ejercicio"
             android:importantForAutofill="no"
             android:inputType="textCapSentences"
             android:minHeight="48dp"
             android:textColor="@color/texto_principal"
             android:textColorHint="@color/texto_secundario" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            android:orientation="horizontal">
-
-            <EditText
-                android:id="@+id/edtSeries"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginEnd="8dp"
-                android:layout_weight="1"
-                android:hint="@string/hint_series"
-                android:importantForAutofill="no"
-                android:inputType="number"
-                android:minHeight="48dp"
-                android:textColor="@color/texto_principal"
-                android:textColorHint="@color/texto_secundario" />
-
-            <EditText
-                android:id="@+id/edtRepeticiones"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginEnd="8dp"
-                android:layout_weight="1"
-                android:hint="@string/hint_repeticiones"
-                android:importantForAutofill="no"
-                android:inputType="number"
-                android:minHeight="48dp"
-                android:textColor="@color/texto_principal"
-                android:textColorHint="@color/texto_secundario" />
-
-            <EditText
-                android:id="@+id/edtPesoKg"
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:hint="@string/hint_peso_kg"
-                android:importantForAutofill="no"
-                android:inputType="numberDecimal"
-                android:minHeight="48dp"
-                android:textColor="@color/texto_principal"
-                android:textColorHint="@color/texto_secundario" />
-        </LinearLayout>
-
-        <EditText
-            android:id="@+id/edtNotasEjercicio"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="24dp"
-            android:gravity="top|start"
-            android:hint="@string/hint_notas_ejercicio"
-            android:importantForAutofill="no"
-            android:inputType="textMultiLine"
-            android:minLines="3"
-            android:textColor="@color/texto_principal"
-            android:textColorHint="@color/texto_secundario" />
-
         <Button
-            android:id="@+id/btnGuardarRutina"
+            android:id="@+id/btnBuscarEjercicio"
             style="@style/EstiloBotonPrimario"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/btn_guardar_rutina" />
+            android:layout_marginBottom="12dp"
+            android:onClick="buscarEjercicio"
+            android:text="@string/btn_buscar_ejercicio" />
+
+        <Button
+            android:id="@+id/btnVolverAgregar"
+            style="@style/EstiloBotonSecundario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="volverLista"
+            android:text="@string/btn_volver" />
 
     </LinearLayout>
 </ScrollView>

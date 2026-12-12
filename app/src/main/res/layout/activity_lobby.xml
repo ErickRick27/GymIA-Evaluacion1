@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_pantalla"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        style="@style/EstiloTituloPantalla"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Bienvenido a GymIA" />
+
+    <TextView
+        style="@style/EstiloSubtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="¿Qué quieres entrenar hoy?" />
+
+    <Button
+        android:id="@+id/btnLobbyEjercicios"
+        style="@style/EstiloBotonPrimario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:onClick="irAMisEjercicios"
+        android:text="Mis ejercicios" />
+
+    <Button
+        android:id="@+id/btnLobbyIA"
+        style="@style/EstiloBotonPrimario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:onClick="irAIA"
+        android:text="Entrenador IA" />
+
+    <Button
+        android:id="@+id/btnLobbyCerrarSesion"
+        style="@style/EstiloBotonSecundario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="cerrarSesion"
+        android:text="Cerrar sesión"
+        android:textColor="@color/peligro" />
+
+</LinearLayout>

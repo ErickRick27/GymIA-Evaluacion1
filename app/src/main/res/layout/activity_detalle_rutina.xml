@@ -56,6 +56,15 @@
                 android:textStyle="bold" />
 
             <TextView
+                android:id="@+id/txtDetalleDesglose"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/texto_principal"
+                android:textSize="15sp" />
+
+            <TextView
                 android:id="@+id/txtDetalleObservacion"
                 style="@style/EstiloSubtitulo"
                 android:layout_width="match_parent"
@@ -63,6 +72,15 @@
                 android:layout_marginTop="14dp"
                 android:text="@string/detalle_observacion" />
         </LinearLayout>
+        <Button
+            android:id="@+id/btnEliminarEjercicio"
+            style="@style/EstiloBotonPrimario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="@color/peligro"
+            android:onClick="eliminarEjercicio"
+            android:text="Eliminar ejercicio" />
 
         <Button
             android:id="@+id/btnVolverDetalle"

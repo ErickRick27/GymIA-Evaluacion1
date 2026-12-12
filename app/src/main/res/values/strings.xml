@@ -94,4 +94,16 @@ Consejo IA: Prioriza el control en la fase excéntrica para evitar fatiga lumbar
     <string name="toast_busqueda">Buscando "%1$s" en %2$s</string>
     <string name="formato_peso">Peso: %1$s</string>
     <string name="formato_series">Series: %1$d</string>
+
+    <!-- Textos Firestore -->
+    <string name="toast_ejercicio_guardado">Ejercicio guardado en la nube</string>
+    <string name="toast_ejercicio_eliminado">Ejercicio eliminado</string>
+    <string name="err_firestore">Error al conectar con Firestore</string>
+
+    <!-- Configuración Gemini (Actividad 4) -->
+    <string name="gemini_model" translatable="false">gemini-3.5-flash-lite</string>
+    <string name="gemini_prompt_rutina">Eres un entrenador personal certificado. Responde en español de Chile, con lenguaje respetuoso y sin formato Markdown (no uses asteriscos ni almohadillas). Petición del usuario: "%1$s".\nEjercicios que el usuario ya tiene guardados:\n%2$s\nInstrucciones:\n1. Si el usuario tiene ejercicios guardados que sirvan para su petición, inclúyelos respetando sus datos.\n2. Si no tiene ejercicios guardados o los que tiene son de otro grupo muscular distinto al que pide, recomiéndale una rutina completa desde cero que se adapte exactamente a lo que pidió.\n3. Escribe cada ejercicio recomendado exactamente en este formato de una línea:\nEJERCICIO: Nombre del ejercicio | PESO: Peso sugerido (Series x Reps)\n4. Al final agrega 2 líneas con recomendaciones de descanso.</string>
+    <string name="ia_pensando">Leyendo tus ejercicios y generando rutina...</string>
+    <string name="ia_sin_registros">No tienes ejercicios guardados todavía. Agrega algunos ejercicios en tu lista antes de pedir una rutina.</string>
+    <string name="ia_error">No se pudo conectar con la IA. Revisa tu conexión e intenta nuevamente.</string>
 </resources>

@@ -21,7 +21,7 @@ class LoginActivity : AppCompatActivity() {
 
         auth = FirebaseAuth.getInstance()
         if (auth.currentUser != null) {
-            startActivity(Intent(this, ListaRutinasActivity::class.java))
+            startActivity(Intent(this, LobbyActivity::class.java))
             finish()
             return
         }
@@ -54,7 +54,7 @@ class LoginActivity : AppCompatActivity() {
             .addOnCompleteListener(this) { task ->
                 if (task.isSuccessful) {
                     Toast.makeText(this, getString(R.string.toast_login_ok), Toast.LENGTH_SHORT).show()
-                    startActivity(Intent(this, ListaRutinasActivity::class.java))
+                    startActivity(Intent(this, LobbyActivity::class.java))
                     finish()
                 } else {
                     Toast.makeText(this, getString(R.string.toast_login_error), Toast.LENGTH_SHORT).show()

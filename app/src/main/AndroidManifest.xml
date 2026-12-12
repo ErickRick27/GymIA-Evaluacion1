@@ -25,6 +25,10 @@
             android:exported="false" />
 
         <activity
+            android:name=".LobbyActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".ListaRutinasActivity"
             android:exported="false" />
 

@@ -6,62 +6,54 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-    <!-- Barra superior con título y botones (+ Agregar, IA, X cerrar sesión) -->
-    <LinearLayout
+    <!-- Cabecera: Botón Volver a la izquierda y Título centrado -->
+    <RelativeLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
-        android:paddingBottom="10dp">
+        android:paddingBottom="12dp">
+
+        <Button
+            android:id="@+id/btnVolverLobby"
+            style="@style/EstiloBotonSecundario"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:onClick="volverLobby"
+            android:text="Volver" />
 
         <TextView
             android:id="@+id/txtTituloLista"
             style="@style/EstiloTituloPantalla"
-            android:layout_width="0dp"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
+            android:layout_centerInParent="true"
             android:text="@string/titulo_lista" />
+    </RelativeLayout>
 
-        <Button
-            android:id="@+id/btnNuevaRutina"
-            style="@style/EstiloBotonPrimario"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="6dp"
-            android:onClick="abrirAgregar"
-            android:text="@string/btn_nueva_rutina" />
-
-        <Button
-            android:id="@+id/btnAbrirIA"
-            style="@style/EstiloBotonSecundario"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="6dp"
-            android:onClick="abrirIA"
-            android:text="@string/btn_abrir_ia" />
-
-        <Button
-            android:id="@+id/btnCerrarSesion"
-            style="@style/EstiloBotonSecundario"
-            android:layout_width="48dp"
-            android:layout_height="wrap_content"
-            android:contentDescription="@string/desc_cerrar_sesion"
-            android:onClick="cerrarSesion"
-            android:paddingLeft="0dp"
-            android:paddingRight="0dp"
-            android:text="@string/btn_cerrar_sesion"
-            android:textColor="@color/peligro" />
-    </LinearLayout>
+    <!-- Botón + Agregar a lo ancho con margen prudente -->
+    <Button
+        android:id="@+id/btnNuevaRutina"
+        style="@style/EstiloBotonPrimario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="12dp"
+        android:onClick="abrirAgregar"
+        android:text="@string/btn_nueva_rutina" />
 
     <TextView
         android:id="@+id/txtSubtituloHistorial"
         style="@style/EstiloSubtitulo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
         android:layout_marginBottom="12dp"
-        android:text="@string/subtitulo_historial" />
+        android:text="Toca +1 para sumar repeticiones, guarda la serie o toca la fila para ver el detalle" />
 
-    <!-- RecyclerView en lugar del ScrollView -->
+    <!-- Lista de ejercicios desde Firestore -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvEjercicios"
         android:layout_width="match_parent"

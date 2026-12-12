@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/fondo_pantalla"
@@ -90,10 +91,20 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:lineSpacingExtra="5dp"
-                android:text="@string/placeholder_respuesta_ia"
+                tools:text="@string/placeholder_respuesta_ia"
                 android:textColor="@color/texto_principal"
                 android:textSize="14sp" />
         </LinearLayout>
+
+        <Button
+            android:id="@+id/btnGuardarRutinaIA"
+            style="@style/EstiloBotonPrimario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:onClick="guardarRutinaEnEjercicios"
+            android:text="Guardar ejercicios en mi lista"
+            android:visibility="gone" />
 
     </LinearLayout>
 </ScrollView>

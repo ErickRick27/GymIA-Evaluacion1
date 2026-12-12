@@ -16,7 +16,7 @@
             style="@style/EstiloTituloPantalla"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/titulo_agregar" />
+            android:text="Nuevo ejercicio" />
 
         <TextView
             android:id="@+id/txtSubtituloAgregar"
@@ -25,45 +25,40 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
             android:layout_marginBottom="20dp"
-            android:text="@string/subtitulo_agregar" />
-
-        <TextView
-            android:id="@+id/txtEtiquetaSpinner"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="6dp"
-            android:text="@string/etiqueta_grupo_spinner"
-            android:textColor="@color/texto_principal"
-            android:textSize="15sp"
-            android:textStyle="bold" />
-
-        <Spinner
-            android:id="@+id/spGrupoMuscular"
-            android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginBottom="16dp"
-            android:entries="@array/grupos_musculares_array" />
+            android:text="Registra un ejercicio y el peso con el que trabajas" />
 
         <EditText
-            android:id="@+id/edtBuscarEjercicio"
+            android:id="@+id/edtNombreEjercicio"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="24dp"
-            android:hint="@string/hint_buscar_ejercicio"
+            android:layout_marginBottom="16dp"
+            android:hint="Nombre del ejercicio (ej. Press banca)"
             android:importantForAutofill="no"
             android:inputType="textCapSentences"
             android:minHeight="48dp"
             android:textColor="@color/texto_principal"
             android:textColorHint="@color/texto_secundario" />
 
+        <EditText
+            android:id="@+id/edtPesoEjercicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:hint="Peso (ej. 60 kg)"
+            android:importantForAutofill="no"
+            android:inputType="text"
+            android:minHeight="48dp"
+            android:textColor="@color/texto_principal"
+            android:textColorHint="@color/texto_secundario" />
+
         <Button
-            android:id="@+id/btnBuscarEjercicio"
+            android:id="@+id/btnGuardarEjercicio"
             style="@style/EstiloBotonPrimario"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
-            android:onClick="buscarEjercicio"
-            android:text="@string/btn_buscar_ejercicio" />
+            android:onClick="guardarEjercicio"
+            android:text="Guardar ejercicio" />
 
         <Button
             android:id="@+id/btnVolverAgregar"
